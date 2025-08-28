@@ -1,3 +1,7 @@
+### Executar script
+```bash
+curl -L --create-dirs -o ~/.cloudsql-proxy/cloudsql-proxy https://raw.githubusercontent.com/GASI-MTI/CloudSQLProxy/main/cloudsql-proxy.sh && chmod +x ~/.cloudsql-proxy/cloudsql-proxy && ~/.cloudsql-proxy/cloudsql-proxy
+```
 
 # Explicação Técnica — Script `cloudsql-proxy.sh`
 
